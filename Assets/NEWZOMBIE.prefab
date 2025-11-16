@@ -254,11 +254,11 @@ MonoBehaviour:
   stopDistance: 0.3
   actualHitRange: 0.5
   healthPackPrefab: {fileID: 4565199246046715745, guid: e1f31f8e40e2fbe409a097db2a125fc1, type: 3}
-  healthDropChance: 5
+  healthDropChance: 4
   nukePrefab: {fileID: 5924093447583525250, guid: 15a35cfab98cd9b43bdb64b3b712ffea, type: 3}
   nukeDropChance: 0.5
   ammoPackPrefab: {fileID: 4038811397628739830, guid: 18bff1ffb87fec94db540c04540fc6cf, type: 3}
-  ammoDropChance: 7
+  ammoDropChance: 6
   hitSound: {fileID: 8300000, guid: 75e8a4fba32cde845a09fb0363a4e723, type: 3}
   attackSound: {fileID: 8300000, guid: a6fa9bdaef72e234d81b28a9d31b7583, type: 3}
   attackVolume: 0.7
