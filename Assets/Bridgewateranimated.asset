@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Bridgewateranimated
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 7158990447539576754, guid: 141141b0dc30a3d4b8e5ff31b384048c, type: 3}
+  - {fileID: 8205825265426967957, guid: d7097dcc03ec0a048a554b9a32623179, type: 3}
+  - {fileID: -3177150302208208208, guid: b99372de973d6284abe8c8626bef39aa, type: 3}
+  - {fileID: 711103345919868534, guid: 0f88ac95f570d3047b670a150071dd58, type: 3}
+  - {fileID: 4181310348259693425, guid: a7be0315420c64b4b91a643b8fb5026e, type: 3}
+  - {fileID: 5591109463833344212, guid: e37527c591686814da87445dc7ac208d, type: 3}
+  m_MinSpeed: 3
+  m_MaxSpeed: 3
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

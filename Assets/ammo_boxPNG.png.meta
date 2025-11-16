@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 348131ae99b3b7f4aae2aff6ea1899d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8583341853869591106
+    second: ammo-box-png-18_0
+  - first:
+      213: -4111344844747017122
+    second: ammo-box-png-18_1
+  - first:
+      213: -3966360801509775564
+    second: ammo-box-png-18_2
+  - first:
+      213: 8680300822213167806
+    second: ammo-box-png-18_3
+  - first:
+      213: -799872173103279166
+    second: ammo-box-png-18_4
+  - first:
+      213: 358737213753193287
+    second: ammo-box-png-18_5
+  - first:
+      213: -3458917820839906201
+    second: ammo-box-png-18_6
+  - first:
+      213: -4427872765268879153
+    second: ammo-box-png-18_7
+  - first:
+      213: 3470039462640092864
+    second: ammo-box-png-18_8
+  - first:
+      213: 9171464927989844987
+    second: ammo-box-png-18_9
+  - first:
+      213: 5835060244811703652
+    second: ammo-box-png-18_10
+  - first:
+      213: -8569853425588781269
+    second: ammo-box-png-18_11
+  - first:
+      213: -4008770398457122080
+    second: ammo-box-png-18_12
+  - first:
+      213: 2053502145763123745
+    second: ammo-box-png-18_13
+  - first:
+      213: -6900328224716599836
+    second: ammo-box-png-18_14
+  - first:
+      213: -8995250693534775089
+    second: ammo-box-png-18_15
+  - first:
+      213: 87969023128671234
+    second: ammo-box-png-18_16
+  - first:
+      213: 1776877432469387041
+    second: ammo-box-png-18_17
+  - first:
+      213: -4051640071184170483
+    second: ammo-box-png-18_18
+  - first:
+      213: 8443203572140740521
+    second: ammo-box-png-18_19
+  - first:
+      213: 2607463349769579269
+    second: ammo-box-png-18_20
+  - first:
+      213: 4477616970767147608
+    second: ammo-box-png-18_21
+  - first:
+      213: -1520551843455343034
+    second: ammo-box-png-18_22
+  - first:
+      213: 6029149723801467223
+    second: ammo-box-png-18_23
+  - first:
+      213: 1570054716399739271
+    second: ammo-box-png-18_24
+  - first:
+      213: -4074060139483420936
+    second: ammo-box-png-18_25
+  - first:
+      213: -4066285051892854823
+    second: ammo-box-png-18_26
+  - first:
+      213: -6942306820601800560
+    second: ammo-box-png-18_27
+  - first:
+      213: -3382785512523292227
+    second: ammo-box-png-18_28
+  - first:
+      213: -8978411606395970493
+    second: ammo-box-png-18_29
+  - first:
+      213: 7187545941937066091
+    second: ammo-box-png-18_30
+  - first:
+      213: -8938590458944111258
+    second: ammo-box-png-18_31
+  - first:
+      213: 4338301042632443943
+    second: ammo-box-png-18_32
+  - first:
+      213: -6523567076162364432
+    second: ammo-box-png-18_33
+  - first:
+      213: -7576628780878212882
+    second: ammo-box-png-18_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ammo-box-png-18_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 639
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb53c567f08d1e880800000000000000
+      internalID: -8583341853869591106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 215
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5478b385a191f6c0800000000000000
+      internalID: -4111344844747017122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_2
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 220
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437e9fe9dd7a4f8c0800000000000000
+      internalID: -3966360801509775564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_3
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 214
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba0c8b8b9f967870800000000000000
+      internalID: 8680300822213167806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_4
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 207
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c395781f7846e4f0800000000000000
+      internalID: -799872173103279166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_5
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 202
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743f871689d7af400800000000000000
+      internalID: 358737213753193287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 206
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764b19d61947fffc0800000000000000
+      internalID: -3458917820839906201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_7
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 192
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8958b0e290d82c0800000000000000
+      internalID: -4427872765268879153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_8
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 187
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c60047918e082030800000000000000
+      internalID: 3470039462640092864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_9
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 197
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbc9ce62c6974f70800000000000000
+      internalID: 9171464927989844987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_10
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 183
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465610f806c4af050800000000000000
+      internalID: 5835060244811703652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_11
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 176
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fbd96e6b3c11980800000000000000
+      internalID: -8569853425588781269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 181
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2bcdddf8cfd58c0800000000000000
+      internalID: -4008770398457122080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 171
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122a6b752518f7c10800000000000000
+      internalID: 2053502145763123745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_14
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 170
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed4a240a0c1d30a0800000000000000
+      internalID: -6900328224716599836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 172
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8064237237a2380800000000000000
+      internalID: -8995250693534775089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_16
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 163
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20492d64c57883100800000000000000
+      internalID: 87969023128671234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_17
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127febb4c9cb8a810800000000000000
+      internalID: 1776877432469387041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 152
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02445f52dea5c7c0800000000000000
+      internalID: -4051640071184170483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_19
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 154
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af02c33ae84c2570800000000000000
+      internalID: 8443203572140740521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 158
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50badd70a129f2420800000000000000
+      internalID: 2607463349769579269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_21
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 148
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85226d659e0b32e30800000000000000
+      internalID: 4477616970767147608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_22
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 143
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6466744972ae5eae0800000000000000
+      internalID: -1520551843455343034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_23
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759b4d0eab7dba350800000000000000
+      internalID: 6029149723801467223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_24
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781eee03274f9c510800000000000000
+      internalID: 1570054716399739271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 132
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6238073e70677c0800000000000000
+      internalID: -4074060139483420936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_26
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 129
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df02761a47a197c0800000000000000
+      internalID: -4066285051892854823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_27
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 123
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09812448ab8f7af90800000000000000
+      internalID: -6942306820601800560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_28
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db126b6cf7eed01d0800000000000000
+      internalID: -3382785512523292227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_29
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 102
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c1681b636466380800000000000000
+      internalID: -8978411606395970493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_30
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 111
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6095f3f3fa4fb360800000000000000
+      internalID: 7187545941937066091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_31
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 91
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66db0f5165fb3f380800000000000000
+      internalID: -8938590458944111258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_32
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 91
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72840de10ddb43c30800000000000000
+      internalID: 4338301042632443943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_33
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 68
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb98ecbe42a775a0800000000000000
+      internalID: -6523567076162364432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ammo-box-png-18_34
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0d0c834486ad690800000000000000
+      internalID: -7576628780878212882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ammo-box-png-18_0: -8583341853869591106
+      ammo-box-png-18_1: -4111344844747017122
+      ammo-box-png-18_10: 5835060244811703652
+      ammo-box-png-18_11: -8569853425588781269
+      ammo-box-png-18_12: -4008770398457122080
+      ammo-box-png-18_13: 2053502145763123745
+      ammo-box-png-18_14: -6900328224716599836
+      ammo-box-png-18_15: -8995250693534775089
+      ammo-box-png-18_16: 87969023128671234
+      ammo-box-png-18_17: 1776877432469387041
+      ammo-box-png-18_18: -4051640071184170483
+      ammo-box-png-18_19: 8443203572140740521
+      ammo-box-png-18_2: -3966360801509775564
+      ammo-box-png-18_20: 2607463349769579269
+      ammo-box-png-18_21: 4477616970767147608
+      ammo-box-png-18_22: -1520551843455343034
+      ammo-box-png-18_23: 6029149723801467223
+      ammo-box-png-18_24: 1570054716399739271
+      ammo-box-png-18_25: -4074060139483420936
+      ammo-box-png-18_26: -4066285051892854823
+      ammo-box-png-18_27: -6942306820601800560
+      ammo-box-png-18_28: -3382785512523292227
+      ammo-box-png-18_29: -8978411606395970493
+      ammo-box-png-18_3: 8680300822213167806
+      ammo-box-png-18_30: 7187545941937066091
+      ammo-box-png-18_31: -8938590458944111258
+      ammo-box-png-18_32: 4338301042632443943
+      ammo-box-png-18_33: -6523567076162364432
+      ammo-box-png-18_34: -7576628780878212882
+      ammo-box-png-18_4: -799872173103279166
+      ammo-box-png-18_5: 358737213753193287
+      ammo-box-png-18_6: -3458917820839906201
+      ammo-box-png-18_7: -4427872765268879153
+      ammo-box-png-18_8: 3470039462640092864
+      ammo-box-png-18_9: 9171464927989844987
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
