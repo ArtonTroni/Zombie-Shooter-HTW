@@ -11,7 +11,7 @@ public class PauseMenu : MonoBehaviour
     {
         // PausenMenu darf nicht beim Start da sein, erst nach Aufruf
         isPaused = false;
-        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
+        pauseMenuPanel.SetActive(false);
     }
 
     void Update()
@@ -37,14 +37,14 @@ public class PauseMenu : MonoBehaviour
     // Weiter-Button Funktion
     public void Resume()
     {
-        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
+        pauseMenuPanel.SetActive(false);
         Time.timeScale = 1f;
         isPaused = false;
     }
 
     void Pause()
     {
-        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(true);
+        pauseMenuPanel.SetActive(true);
         Time.timeScale = 0f;
         isPaused = true;
     }

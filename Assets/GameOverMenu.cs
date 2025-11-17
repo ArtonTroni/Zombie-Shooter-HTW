@@ -12,24 +12,18 @@ public class GameOverMenu : MonoBehaviour
     void Start()
     {
         // Menu beim start unsichtbar
-        if (gameOverPanel != null)
-        {
-            gameOverPanel.SetActive(false);
-        }
+        gameOverPanel.SetActive(false);
     }
 
     // Wenn Spieler stirbt
     public void ShowGameOverScreen(int finalScore, int finalWave)
     {
-        if (gameOverPanel != null)
-        {
-            // Texte setzen
-            finalScoreText.text = "Score: " + finalScore;
-            finalWaveText.text = "Welle: " + finalWave;
+        // Texte setzen
+        finalScoreText.text = "Score: " + finalScore;
+        finalWaveText.text = "Welle: " + finalWave;
             
-            // Menu sichtbar
-            gameOverPanel.SetActive(true);
-        }
+        // Menu sichtbar
+        gameOverPanel.SetActive(true);
     }
 
     // "Erneut Spielen"-Button Methode

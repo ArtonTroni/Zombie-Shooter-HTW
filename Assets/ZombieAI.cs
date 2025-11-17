@@ -32,7 +32,6 @@ public class ZombieAI : MonoBehaviour
     [Range(0f, 1f)]
     public float attackVolume = 0.7f;
 
-    // Private Variablen
     private float nextAttackTime = 0f;
     private PlayerController playerControllerCache;
     private Transform player;
@@ -57,27 +56,18 @@ public class ZombieAI : MonoBehaviour
         audioSource = GetComponent<AudioSource>(); 
         originalMoveSpeed = moveSpeed; 
         
-        if (spriteRenderer != null && spriteRenderer.material != null) 
-        {
-            // Instanz des Materials, um nur diesen Zombie zu flashen
-            hitFlashMaterial = spriteRenderer.material; 
-        }
+      
+        // Instanz des Materials, um nur diesen Zombie zu flashen
+        hitFlashMaterial = spriteRenderer.material; 
         flashAmountID = Shader.PropertyToID("_FlashAmount");
     }
 
     void Start()
     {
         GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
-        if (playerObject != null)
-        {
-            player = playerObject.transform;
-            playerControllerCache = playerObject.GetComponent<PlayerController>();
-            playerCollider = playerObject.GetComponent<Collider2D>();
-        }
-        else
-        {
-            Debug.LogError("Zombie kann Spieler nicht finden! Hast du den Spieler getaggt?");
-        }
+        player = playerObject.transform;
+        playerControllerCache = playerObject.GetComponent<PlayerController>();
+        playerCollider = playerObject.GetComponent<Collider2D>();
     }
     
     public void SetInitialSpeed(float speed)
@@ -88,7 +78,7 @@ public class ZombieAI : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (anim != null && anim.GetBool("isHurt"))
+        if (anim.GetBool("isHurt"))
         {
             if (player != null)
             {
@@ -103,10 +93,10 @@ public class ZombieAI : MonoBehaviour
             return; 
         }
 
-        if (this.enabled == false || player == null || playerCollider == null || myCollider == null)
+        if (this.enabled == false)
         {
             rb.linearVelocity = Vector2.zero;
-            if (anim != null) anim.SetFloat("Speed", 0f);
+            anim.SetFloat("Speed", 0f);
             return;
         }
 
@@ -118,7 +108,7 @@ public class ZombieAI : MonoBehaviour
         if (distanceToPlayer > stopDistance)
         {
             rb.linearVelocity = movementDirection * moveSpeed;
-            if (spriteRenderer != null && directionToPlayerCenter != 0)
+            if (directionToPlayerCenter != 0)
             {
                 spriteRenderer.flipX = directionToPlayerCenter < 0;
             }
@@ -126,7 +116,7 @@ public class ZombieAI : MonoBehaviour
         else
         {
             rb.linearVelocity = Vector2.zero;
-            if (spriteRenderer != null && directionToPlayerCenter != 0)
+            if (directionToPlayerCenter != 0)
             {
                 spriteRenderer.flipX = directionToPlayerCenter < 0;
             }
@@ -137,10 +127,7 @@ public class ZombieAI : MonoBehaviour
             }
         }
 
-        if (anim != null)
-        {
             anim.SetFloat("Speed", rb.linearVelocity.magnitude);
-        }
     }
 
     public void TakeDamage(int damageAmount)
@@ -150,16 +137,11 @@ public class ZombieAI : MonoBehaviour
         health -= damageAmount;
 
         // Hit-Flash wird ausgelöst
-        if (hitFlashMaterial != null)
-        {
-            StartCoroutine(HitFlashEffect());
-        }
+        StartCoroutine(HitFlashEffect());
 
-        if (audioSource != null && hitSound != null)
-        {
-            audioSource.pitch = Random.Range(0.6f, 1.4f); 
-            audioSource.PlayOneShot(hitSound);
-        }
+
+        audioSource.pitch = Random.Range(0.6f, 1.4f); 
+        audioSource.PlayOneShot(hitSound);
 
         if (health <= 0)
         {
@@ -167,7 +149,7 @@ public class ZombieAI : MonoBehaviour
             return; 
         }
         
-        if (anim != null && this.enabled && !anim.GetBool("isHurt"))
+        if (this.enabled && !anim.GetBool("isHurt"))
         {
             anim.SetBool("isHurt", true);
             moveSpeed = originalMoveSpeed * 0.3f;
@@ -186,69 +168,53 @@ public class ZombieAI : MonoBehaviour
 
         GameManager.Instance.ZombieDied(); 
 
-        // DROP-LOGIK
+        // Drop-Logik
         float randomValue = Random.Range(0f, 100f);
-        if (randomValue <= nukeDropChance && nukePrefab != null)
+        if (randomValue <= nukeDropChance)
         {
             Instantiate(nukePrefab, transform.position, Quaternion.identity);
         }
         
         randomValue = Random.Range(0f, 100f); 
-        if (randomValue <= healthDropChance && healthPackPrefab != null)
+        if (randomValue <= healthDropChance)
         {
             Instantiate(healthPackPrefab, transform.position, Quaternion.identity);
         }
         
         randomValue = Random.Range(0f, 100f); 
-        if (randomValue <= ammoDropChance && ammoPackPrefab != null)
+        if (randomValue <= ammoDropChance)
         {
             Instantiate(ammoPackPrefab, transform.position, Quaternion.identity);
         }
 
         
 
-        if (myCollider != null) 
-        {
-            myCollider.enabled = false;
-        }
-        if (rb != null) 
-        {
-            rb.simulated = false;
-        }
-
-        if(anim != null) anim.SetTrigger("Dead");
-
+        myCollider.enabled = false;
+        rb.simulated = false;
+        anim.SetTrigger("Dead");
         Destroy(gameObject, 3f);
     }
 
     void AttackPlayer()
     {
-        if(anim != null)
-        {
-            anim.SetTrigger("Attack");
-        }
+        anim.SetTrigger("Attack");
     }
     
     public void PlayAttackSound()
     {
-        if (audioSource != null && attackSound != null)
-        {
-            audioSource.pitch = 1.0f;
+        audioSource.pitch = 1.0f;
             
-            audioSource.PlayOneShot(attackSound, attackVolume);
-        }
+        audioSource.PlayOneShot(attackSound, attackVolume);
     }
 
     public void DealDamage()
     {
-        if (playerControllerCache != null && player != null && playerCollider != null && myCollider != null)
-        {
-            float distanceToPlayer = myCollider.Distance(playerCollider).distance;
 
-            if (distanceToPlayer <= actualHitRange)
-            {
-                playerControllerCache.TakeDamage(damage);
-            }
+        float distanceToPlayer = myCollider.Distance(playerCollider).distance;
+
+        if (distanceToPlayer <= actualHitRange)
+        {
+            playerControllerCache.TakeDamage(damage);
         }
     }
     

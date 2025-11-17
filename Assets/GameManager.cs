@@ -14,7 +14,7 @@ public class GameManager : MonoBehaviour
     public TextMeshProUGUI scoreText;
 
     [Header("Wellen-Einstellungen")]
-    public int baseEnemiesPerWave = 5;  
+    public int baseEnemiesPerWave = 8;  
     public float timeBetweenWaves = 5f; 
     public float spawnDelay = 1f;      
 
@@ -60,7 +60,7 @@ public class GameManager : MonoBehaviour
         ZombieAI[] existingZombies = FindObjectsOfType<ZombieAI>();
         foreach (ZombieAI zombie in existingZombies)
         {
-            if (zombie != null && zombie.enabled)
+            if (zombie.enabled)
             {
                 zombie.TakeDamage(99999); 
             }
@@ -92,27 +92,19 @@ public class GameManager : MonoBehaviour
         Debug.Log("GAMEMANAGER: Starte Welle " + currentWave + ". Spawne " + enemiesToSpawnThisWave + " Zombies.");
         for (int i = 0; i < enemiesToSpawnThisWave; i++)
         {
-            if (zombiePrefab == null || spawnPoints.Length == 0)
-            {
-                Debug.LogError("Zombie Prefab oder Spawnpunkte fehlen!");
-                yield break; 
-            }
-            Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)];
-            GameObject zombieObj = Instantiate(zombiePrefab, spawnPoint.position, spawnPoint.rotation);
+            Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)]; // Random Spawn
+            GameObject zombieObj = Instantiate(zombiePrefab, spawnPoint.position, spawnPoint.rotation); // Erstellt Instanz von Zombie mit vorher gelegten Spawn
             ZombieAI zombieAI = zombieObj.GetComponent<ZombieAI>();
-            if (zombieAI != null)
-            {
-                zombieAI.health += (currentWave - 1); 
-                float currentMinSpeed = wave1MinSpeed + (currentWave - 1) * speedIncreasePerWave;
-                float currentMaxSpeed = wave1MaxSpeed + (currentWave - 1) * speedIncreasePerWave;
-                currentMinSpeed = Mathf.Min(currentMinSpeed, absoluteMaxSpeed);
-                currentMaxSpeed = Mathf.Min(currentMaxSpeed, absoluteMaxSpeed);
-                float randomSpeed = Random.Range(currentMinSpeed, currentMaxSpeed);
-                zombieAI.moveSpeed = randomSpeed;
-            }
+            zombieAI.health += (currentWave - 1); // Gesundheit wird erhöht passend zur Welle
+            float currentMinSpeed = wave1MinSpeed + (currentWave - 1) * speedIncreasePerWave;
+            float currentMaxSpeed = wave1MaxSpeed + (currentWave - 1) * speedIncreasePerWave;
+            currentMinSpeed = Mathf.Min(currentMinSpeed, absoluteMaxSpeed);
+            currentMaxSpeed = Mathf.Min(currentMaxSpeed, absoluteMaxSpeed);
+            float randomSpeed = Random.Range(currentMinSpeed, currentMaxSpeed); // Zufällige Speed
+            zombieAI.moveSpeed = randomSpeed; // Zufällige Speed wird hier erst gesetzt
             if (spawnDelay > 0)
             {
-                yield return new WaitForSeconds(spawnDelay);
+                yield return new WaitForSeconds(spawnDelay); // Spawn Delay
             }
         }
         Debug.Log("GAMEMANAGER: Spawnen von Welle " + currentWave + " beendet.");
@@ -140,9 +132,6 @@ public class GameManager : MonoBehaviour
 
     void UpdateScoreUI()
     {
-        if (scoreText != null)
-        {
             scoreText.text = "Score: " + score;
-        }
     }
 }

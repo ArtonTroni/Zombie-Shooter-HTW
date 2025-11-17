@@ -248,7 +248,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieAI
   moveSpeed: 2
-  health: 3
+  health: 30
   damage: 2
   attackSpeed: 1
   stopDistance: 0.3
