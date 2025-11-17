@@ -5,10 +5,7 @@ using TMPro;
 public class GameOverMenu : MonoBehaviour
 {
     [Header("UI-Elemente")]
-    // Das Haupt-Panel, das alles enthält
     public GameObject gameOverPanel;
-    
-    // Die Textfelder für die finale Statistik
     public TextMeshProUGUI finalScoreText;
     public TextMeshProUGUI finalWaveText;
 

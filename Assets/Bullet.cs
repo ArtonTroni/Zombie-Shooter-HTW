@@ -13,7 +13,7 @@ public class Bullet : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         rb.linearVelocity = transform.up * speed;
-        Destroy(gameObject, lifetime);
+        Destroy(gameObject, lifetime); //Selbstzerstörungstimer
     }
 
     // wird aufgerufen, wenn die Kugel etwas berührt
@@ -21,7 +21,7 @@ public class Bullet : MonoBehaviour
     {
         
 
-        // 1. Ignoriere den Spieler
+        // Ignoriere den Spieler
         if (collision.CompareTag("Player"))
         {
             return; // nichts
@@ -40,7 +40,7 @@ public class Bullet : MonoBehaviour
             }
         }
 
-        // 3. Zerstöre die Kugel (trifft Zombie ODER eine Wand)
+        // Zerstöre die Kugel (trifft Zombie oder Wand)
         Destroy(gameObject);
     }
 }

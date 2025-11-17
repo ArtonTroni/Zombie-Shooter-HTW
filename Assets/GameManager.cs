@@ -4,7 +4,7 @@ using TMPro;
 
 public class GameManager : MonoBehaviour
 {
-    // --- SINGLETON ---
+    
     public static GameManager Instance; 
     
     [Header("Referenzen")]
@@ -27,13 +27,11 @@ public class GameManager : MonoBehaviour
     public float speedIncreasePerWave = 0.1f;
     public float absoluteMaxSpeed = 6.0f;
 
-    // Private Zähler
     public int currentWave = 0; // public für Score
     private int enemiesToSpawnThisWave = 0;
     private int enemiesKilledThisWave = 0;
     private bool isWaveActive = false;
-
-    
+  
     void Awake()
     {
         if (Instance == null) {
